@@ -40,7 +40,7 @@ export const profile: Profile = {
   ],
   resume: {
     label: "Résumé",
-    href: "https://drive.google.com/file/d/1Q2PdoT5zwjvTVzYTgNlgHAexpmRiYH3k/view?usp=sharing",
+    href: "https://drive.google.com/file/d/1L7ufuaH322OyuIhilCAu1C9QXoDkayGa/view?usp=sharing",
   },
   // More work, in his words (2026-11-09: "I have HRMS, Smart Restaurant Management System (SRMS),
   // Support ticket system ..."; then "wedding card generation: no need"). Names only until he gives
